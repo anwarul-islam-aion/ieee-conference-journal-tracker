@@ -1,26 +1,7 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "latiniot-2027",
-      "acronym": "IEEE LatinIoT 2027",
-      "url": "https://latiniot2027.iot.ieee.org/",
-      "city": "Santiago",
-      "country": "Chile",
-      "format": "Not stated",
-      "sources": [
-        "https://www.comsoc.org/conferences-events/search",
-        "https://latiniot2027.iot.ieee.org/"
-      ],
-      "verified": "2026-11-21",
-      "organizers": "IEEE ComSoc",
-      "start": "2027-04-28",
-      "end": "2027-04-30",
-      "deadline": "2026-11-28",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
     {
       "id": "icns-2027",
       "acronym": "ICNS 2027",
@@ -2594,6 +2575,25 @@
       "deadline": "2026-10-16",
       "deadline_type": "full paper",
       "deadline_note": "Firm deadline. Notification 15 Dec 2026.",
+      "status": "closed"
+    },
+    {
+      "id": "latiniot-2027",
+      "acronym": "IEEE LatinIoT 2027",
+      "url": "https://latiniot2027.iot.ieee.org/",
+      "city": "Santiago",
+      "country": "Chile",
+      "format": "Not stated",
+      "sources": [
+        "https://www.comsoc.org/conferences-events/search",
+        "https://latiniot2027.iot.ieee.org/"
+      ],
+      "verified": "2026-11-21",
+      "organizers": "IEEE ComSoc",
+      "start": "2027-04-28",
+      "end": "2027-04-30",
+      "deadline": "2026-11-28",
+      "deadline_type": "full paper",
       "status": "closed"
     },
     {
