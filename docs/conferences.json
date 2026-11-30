@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
     {
@@ -1797,46 +1797,6 @@
       "status": "tba"
     },
     {
-      "id": "meae-2026",
-      "acronym": "MEAE 2026",
-      "url": "https://www.meae.org/",
-      "city": "Xi'an",
-      "country": "China",
-      "format": "Not stated",
-      "sources": [
-        "https://ieee-aess.org/ieee-aess-conference-deadlines"
-      ],
-      "verified": "2026-11-21",
-      "name": "12th International Conference on Mechanical Engineering and Aerospace Engineering",
-      "organizers": "Listed by IEEE AESS",
-      "aess": true,
-      "independent": true,
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "deadline_passed": true,
-      "status": "closed"
-    },
-    {
-      "id": "waae-2026",
-      "acronym": "WAAE 2026",
-      "url": "https://waae.net/",
-      "city": "Xi'an",
-      "country": "China",
-      "format": "Not stated",
-      "sources": [
-        "https://ieee-aess.org/ieee-aess-conference-deadlines"
-      ],
-      "verified": "2026-11-21",
-      "name": "World Conference on Aeronautics and Aerospace Engineering",
-      "organizers": "Listed by IEEE AESS",
-      "aess": true,
-      "independent": true,
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "deadline_passed": true,
-      "status": "closed"
-    },
-    {
       "id": "ingarss-2026",
       "acronym": "InGARSS 2026",
       "url": "https://events.vtools.ieee.org/m/537762",
@@ -2859,6 +2819,46 @@
       "aess": true,
       "start": "2026-11-23",
       "end": "2026-11-25",
+      "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "meae-2026",
+      "acronym": "MEAE 2026",
+      "url": "https://www.meae.org/",
+      "city": "Xi'an",
+      "country": "China",
+      "format": "Not stated",
+      "sources": [
+        "https://ieee-aess.org/ieee-aess-conference-deadlines"
+      ],
+      "verified": "2026-11-21",
+      "name": "12th International Conference on Mechanical Engineering and Aerospace Engineering",
+      "organizers": "Listed by IEEE AESS",
+      "aess": true,
+      "independent": true,
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "waae-2026",
+      "acronym": "WAAE 2026",
+      "url": "https://waae.net/",
+      "city": "Xi'an",
+      "country": "China",
+      "format": "Not stated",
+      "sources": [
+        "https://ieee-aess.org/ieee-aess-conference-deadlines"
+      ],
+      "verified": "2026-11-21",
+      "name": "World Conference on Aeronautics and Aerospace Engineering",
+      "organizers": "Listed by IEEE AESS",
+      "aess": true,
+      "independent": true,
+      "start": "2026-11-27",
+      "end": "2026-11-29",
       "deadline_passed": true,
       "status": "past"
     }
