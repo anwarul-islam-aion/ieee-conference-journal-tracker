@@ -1,94 +1,7 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "icns-2027",
-      "acronym": "ICNS 2027",
-      "url": "https://i-cns.org/",
-      "city": "Herndon, Virginia",
-      "country": "USA",
-      "format": "In person",
-      "sources": [
-        "https://i-cns.org/",
-        "https://wimaxforum.org/Page/Events/ICNS-2027"
-      ],
-      "verified": "2026-11-21",
-      "name": "Integrated Communications, Navigation and Surveillance Conference",
-      "organizers": "IEEE AESS · AIAA",
-      "aess": true,
-      "venue": "Westin Washington Dulles Airport",
-      "start": "2027-04-06",
-      "end": "2027-04-08",
-      "deadline": "2026-11-30",
-      "deadline_type": "abstract",
-      "deadline_note": "Abstract deadline extended to 30 Nov 2026 (per the official site).",
-      "status": "open"
-    },
-    {
-      "id": "hpsr-2027",
-      "acronym": "IEEE HPSR 2027",
-      "url": "https://hpsr2027.ieee-hpsr.org/",
-      "city": "Paris",
-      "country": "France",
-      "format": "Not stated",
-      "sources": [
-        "https://www.comsoc.org/conferences-events/search",
-        "https://hpsr2027.ieee-hpsr.org/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on High Performance Switching and Routing",
-      "organizers": "IEEE ComSoc",
-      "start": "2027-06-15",
-      "end": "2027-06-18",
-      "deadline": "2026-11-30",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
-    {
-      "id": "secon-2027",
-      "acronym": "IEEE SECON 2027",
-      "url": "https://secon2027.ieee-secon.org/",
-      "city": "Lisbon",
-      "country": "Portugal",
-      "format": "Not stated",
-      "sources": [
-        "https://www.comsoc.org/conferences-events/search",
-        "https://secon2027.ieee-secon.org/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on Sensing, Communication, and Networking",
-      "organizers": "IEEE ComSoc",
-      "start": "2027-05-05",
-      "end": "2027-05-07",
-      "deadline": "2026-11-30",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
-    {
-      "id": "radarconf-2027",
-      "acronym": "RadarConf'27",
-      "url": "https://radarconf2027.org/",
-      "city": "Bengaluru, Karnataka",
-      "country": "India",
-      "format": "Not stated",
-      "sources": [
-        "https://radarconf2027.org/important-dates/",
-        "https://ieee-aess.org/event/conference/2027-ieee-radar-conference",
-        "https://ieee-aess.org/files/ieeeaess/2026-08/radarconf2027_cfp_11aug26-1.pdf"
-      ],
-      "verified": "2026-11-21",
-      "name": "2027 IEEE Radar Conference",
-      "organizers": "IEEE AESS",
-      "aess": true,
-      "venue": "Sheraton Grand Bengaluru Whitefield",
-      "start": "2027-05-01",
-      "end": "2027-05-06",
-      "deadline": "2026-11-30",
-      "deadline_type": "full paper",
-      "deadline_note": "Extended from 31 Oct 2026 (hard deadline). Main conference 4–6 May; boot camp 1–2 May; workshops/tutorials 3 May. Notification 15 Jan 2027; camera-ready 15 Feb 2027.",
-      "status": "open"
-    },
     {
       "id": "arso-2027",
       "acronym": "IEEE ARSO 2027",
@@ -2491,6 +2404,29 @@
       "status": "closed"
     },
     {
+      "id": "icns-2027",
+      "acronym": "ICNS 2027",
+      "url": "https://i-cns.org/",
+      "city": "Herndon, Virginia",
+      "country": "USA",
+      "format": "In person",
+      "sources": [
+        "https://i-cns.org/",
+        "https://wimaxforum.org/Page/Events/ICNS-2027"
+      ],
+      "verified": "2026-11-21",
+      "name": "Integrated Communications, Navigation and Surveillance Conference",
+      "organizers": "IEEE AESS · AIAA",
+      "aess": true,
+      "venue": "Westin Washington Dulles Airport",
+      "start": "2027-04-06",
+      "end": "2027-04-08",
+      "deadline": "2026-11-30",
+      "deadline_type": "abstract",
+      "deadline_note": "Abstract deadline extended to 30 Nov 2026 (per the official site).",
+      "status": "closed"
+    },
+    {
       "id": "plans-2027",
       "acronym": "PLANS 2027",
       "url": "https://www.ion.org/plans/",
@@ -2553,6 +2489,50 @@
       "start": "2027-04-28",
       "end": "2027-04-30",
       "deadline": "2026-11-28",
+      "deadline_type": "full paper",
+      "status": "closed"
+    },
+    {
+      "id": "radarconf-2027",
+      "acronym": "RadarConf'27",
+      "url": "https://radarconf2027.org/",
+      "city": "Bengaluru, Karnataka",
+      "country": "India",
+      "format": "Not stated",
+      "sources": [
+        "https://radarconf2027.org/important-dates/",
+        "https://ieee-aess.org/event/conference/2027-ieee-radar-conference",
+        "https://ieee-aess.org/files/ieeeaess/2026-08/radarconf2027_cfp_11aug26-1.pdf"
+      ],
+      "verified": "2026-11-21",
+      "name": "2027 IEEE Radar Conference",
+      "organizers": "IEEE AESS",
+      "aess": true,
+      "venue": "Sheraton Grand Bengaluru Whitefield",
+      "start": "2027-05-01",
+      "end": "2027-05-06",
+      "deadline": "2026-11-30",
+      "deadline_type": "full paper",
+      "deadline_note": "Extended from 31 Oct 2026 (hard deadline). Main conference 4–6 May; boot camp 1–2 May; workshops/tutorials 3 May. Notification 15 Jan 2027; camera-ready 15 Feb 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "secon-2027",
+      "acronym": "IEEE SECON 2027",
+      "url": "https://secon2027.ieee-secon.org/",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "format": "Not stated",
+      "sources": [
+        "https://www.comsoc.org/conferences-events/search",
+        "https://secon2027.ieee-secon.org/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on Sensing, Communication, and Networking",
+      "organizers": "IEEE ComSoc",
+      "start": "2027-05-05",
+      "end": "2027-05-07",
+      "deadline": "2026-11-30",
       "deadline_type": "full paper",
       "status": "closed"
     },
@@ -2657,6 +2637,26 @@
       "deadline": "2026-10-26",
       "deadline_type": "full paper",
       "deadline_note": "Final papers and author registration due 10 Feb 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "hpsr-2027",
+      "acronym": "IEEE HPSR 2027",
+      "url": "https://hpsr2027.ieee-hpsr.org/",
+      "city": "Paris",
+      "country": "France",
+      "format": "Not stated",
+      "sources": [
+        "https://www.comsoc.org/conferences-events/search",
+        "https://hpsr2027.ieee-hpsr.org/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on High Performance Switching and Routing",
+      "organizers": "IEEE ComSoc",
+      "start": "2027-06-15",
+      "end": "2027-06-18",
+      "deadline": "2026-11-30",
+      "deadline_type": "full paper",
       "status": "closed"
     },
     {
