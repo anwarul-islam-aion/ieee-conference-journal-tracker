@@ -1,69 +1,7 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "arso-2027",
-      "acronym": "IEEE ARSO 2027",
-      "url": "https://www.ieee-ras.org/event/2027-ieee-international-conference-on-advanced-robotics-and-its-social-impacts-arso-73046/",
-      "city": "San Francisco Bay Area, California",
-      "country": "USA",
-      "format": "Not stated",
-      "sources": [
-        "https://www.ieee-ras.org/events/category/deadlines/list/",
-        "https://www.beri.net/events/ieee-arso-2027"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on Advanced Robotics and its Social Impacts",
-      "organizers": "IEEE RAS",
-      "start": "2027-03-13",
-      "end": "2027-03-15",
-      "deadline": "2026-12-01",
-      "deadline_type": "full paper",
-      "notes": "Listings name Mountain View and Stanford; confirm the venue on the official site.",
-      "status": "open"
-    },
-    {
-      "id": "wowmom-2027",
-      "acronym": "IEEE WoWMoM 2027",
-      "url": "https://callforpaper.org/call-for-papers-ieee-wowmom-2027",
-      "city": "Irvine, California",
-      "country": "USA",
-      "format": "Not stated",
-      "sources": [
-        "https://callforpaper.org/call-for-papers-ieee-wowmom-2027"
-      ],
-      "verified": "2026-10-16",
-      "name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
-      "organizers": "IEEE ComSoc",
-      "dates_text": "June 2027",
-      "deadline": "2026-12-01",
-      "deadline_type": "full paper",
-      "notes": "Date and location from a single listing; confirm on the official site.",
-      "status": "open"
-    },
-    {
-      "id": "nice-2027",
-      "acronym": "NICE 2027",
-      "url": "https://niceworkshop.org/nice-2027/",
-      "city": "Brighton",
-      "country": "United Kingdom",
-      "format": "In person",
-      "sources": [
-        "https://niceworkshop.org/nice-2027/"
-      ],
-      "verified": "2026-11-21",
-      "name": "Neuro-Inspired Computational Elements Conference",
-      "organizers": "Hosted by the University of Sussex",
-      "venue": "University of Sussex",
-      "start": "2027-04-06",
-      "end": "2027-04-08",
-      "deadline": "2026-12-01",
-      "deadline_type": "full paper",
-      "deadline_note": "Extended from 11 Nov 2026. Regular papers 4–8 pages plus references. Late-breaking abstracts due 1 Feb 2027.",
-      "notes": "Proceedings are published and indexed through IEEE (authors may opt out).",
-      "status": "open"
-    },
     {
       "id": "i2mtc-2027",
       "acronym": "I2MTC 2027",
@@ -2323,6 +2261,27 @@
       "status": "closed"
     },
     {
+      "id": "arso-2027",
+      "acronym": "IEEE ARSO 2027",
+      "url": "https://www.ieee-ras.org/event/2027-ieee-international-conference-on-advanced-robotics-and-its-social-impacts-arso-73046/",
+      "city": "San Francisco Bay Area, California",
+      "country": "USA",
+      "format": "Not stated",
+      "sources": [
+        "https://www.ieee-ras.org/events/category/deadlines/list/",
+        "https://www.beri.net/events/ieee-arso-2027"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on Advanced Robotics and its Social Impacts",
+      "organizers": "IEEE RAS",
+      "start": "2027-03-13",
+      "end": "2027-03-15",
+      "deadline": "2026-12-01",
+      "deadline_type": "full paper",
+      "notes": "Listings name Mountain View and Stanford; confirm the venue on the official site.",
+      "status": "closed"
+    },
+    {
       "id": "gemic-2027",
       "acronym": "GeMiC 2027",
       "url": "https://gemic2027.org/",
@@ -2424,6 +2383,28 @@
       "deadline": "2026-11-30",
       "deadline_type": "abstract",
       "deadline_note": "Abstract deadline extended to 30 Nov 2026 (per the official site).",
+      "status": "closed"
+    },
+    {
+      "id": "nice-2027",
+      "acronym": "NICE 2027",
+      "url": "https://niceworkshop.org/nice-2027/",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "format": "In person",
+      "sources": [
+        "https://niceworkshop.org/nice-2027/"
+      ],
+      "verified": "2026-11-21",
+      "name": "Neuro-Inspired Computational Elements Conference",
+      "organizers": "Hosted by the University of Sussex",
+      "venue": "University of Sussex",
+      "start": "2027-04-06",
+      "end": "2027-04-08",
+      "deadline": "2026-12-01",
+      "deadline_type": "full paper",
+      "deadline_note": "Extended from 11 Nov 2026. Regular papers 4–8 pages plus references. Late-breaking abstracts due 1 Feb 2027.",
+      "notes": "Proceedings are published and indexed through IEEE (authors may opt out).",
       "status": "closed"
     },
     {
@@ -2740,6 +2721,25 @@
       "deadline": "2026-11-09",
       "deadline_type": "full paper",
       "deadline_note": "Final deadline (extended from 31 Oct). Notification 5 Mar 2027; final papers 5 Apr 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "wowmom-2027",
+      "acronym": "IEEE WoWMoM 2027",
+      "url": "https://callforpaper.org/call-for-papers-ieee-wowmom-2027",
+      "city": "Irvine, California",
+      "country": "USA",
+      "format": "Not stated",
+      "sources": [
+        "https://callforpaper.org/call-for-papers-ieee-wowmom-2027"
+      ],
+      "verified": "2026-10-16",
+      "name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+      "organizers": "IEEE ComSoc",
+      "dates_text": "June 2027",
+      "deadline": "2026-12-01",
+      "deadline_type": "full paper",
+      "notes": "Date and location from a single listing; confirm on the official site.",
       "status": "closed"
     },
     {
