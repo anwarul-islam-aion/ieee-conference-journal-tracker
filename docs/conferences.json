@@ -1,28 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "i2mtc-2027",
-      "acronym": "I2MTC 2027",
-      "url": "https://i2mtc.ieee-ims.org/2027/",
-      "city": "Chongqing",
-      "country": "China",
-      "format": "Not stated",
-      "sources": [
-        "https://i2mtc.ieee-ims.org/2027/",
-        "https://ieee-ims.org/files/ieeeims/2026-06/i2mtc27-cfp_web-03.pdf"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Instrumentation and Measurement Technology Conference",
-      "organizers": "IEEE Instrumentation & Measurement Society",
-      "start": "2027-05-17",
-      "end": "2027-05-20",
-      "deadline": "2026-12-04",
-      "deadline_type": "full paper",
-      "deadline_note": "First-round notification 22 Jan 2027; revised paper 12 Feb 2027; final manuscript 19 Mar 2027.",
-      "status": "open"
-    },
     {
       "id": "dyspan-2027",
       "acronym": "IEEE DySPAN 2027",
@@ -1648,69 +1627,6 @@
       "status": "tba"
     },
     {
-      "id": "ingarss-2026",
-      "acronym": "InGARSS 2026",
-      "url": "https://events.vtools.ieee.org/m/537762",
-      "city": "Hyderabad, Telangana",
-      "country": "India",
-      "format": "In person",
-      "sources": [
-        "https://events.vtools.ieee.org/m/537762",
-        "https://www.grss-ieee.org/resources/news/call-for-papers-ingarss-2026/"
-      ],
-      "verified": "2026-10-15",
-      "name": "IEEE India Geoscience and Remote Sensing Symposium",
-      "organizers": "IEEE GRSS",
-      "start": "2026-12-01",
-      "end": "2026-12-04",
-      "deadline": "2026-07-15",
-      "deadline_type": "full paper",
-      "deadline_note": "Originally 30 Jun 2026, extended to 15 Jul 2026.",
-      "status": "closed"
-    },
-    {
-      "id": "acmae-2026",
-      "acronym": "ACMAE 2026",
-      "url": "https://acmae.com/",
-      "city": "Phuket",
-      "country": "Thailand",
-      "format": "Not stated",
-      "sources": [
-        "https://ieee-aess.org/ieee-aess-conference-deadlines"
-      ],
-      "verified": "2026-11-21",
-      "name": "17th Asia Conference on Mechanical and Aerospace Engineering",
-      "organizers": "Listed by IEEE AESS",
-      "aess": true,
-      "independent": true,
-      "start": "2026-12-02",
-      "end": "2026-12-04",
-      "deadline_passed": true,
-      "status": "closed"
-    },
-    {
-      "id": "sti-2026",
-      "acronym": "STI 2026",
-      "url": "https://sti.green.edu.bd/",
-      "city": "Dhaka",
-      "country": "Bangladesh",
-      "format": "Not stated",
-      "sources": [
-        "https://sti.green.edu.bd/",
-        "https://green.edu.bd/news-details/call-for-papers-sti-2026"
-      ],
-      "verified": "2026-10-15",
-      "name": "IEEE 8th International Conference on Sustainable Technologies for Industry 5.0",
-      "organizers": "Green University of Bangladesh",
-      "venue": "Green University permanent campus, Purbachal",
-      "start": "2026-12-03",
-      "end": "2026-12-04",
-      "deadline": "2026-08-15",
-      "deadline_type": "full paper",
-      "deadline_note": "The university news post and EasyChair list 10–11 Dec 2026 instead.",
-      "status": "closed"
-    },
-    {
       "id": "lamc-2026",
       "acronym": "IEEE LAMC 2026",
       "url": "http://lamc-ieee.org/",
@@ -2538,6 +2454,27 @@
       "status": "closed"
     },
     {
+      "id": "i2mtc-2027",
+      "acronym": "I2MTC 2027",
+      "url": "https://i2mtc.ieee-ims.org/2027/",
+      "city": "Chongqing",
+      "country": "China",
+      "format": "Not stated",
+      "sources": [
+        "https://i2mtc.ieee-ims.org/2027/",
+        "https://ieee-ims.org/files/ieeeims/2026-06/i2mtc27-cfp_web-03.pdf"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Instrumentation and Measurement Technology Conference",
+      "organizers": "IEEE Instrumentation & Measurement Society",
+      "start": "2027-05-17",
+      "end": "2027-05-20",
+      "deadline": "2026-12-04",
+      "deadline_type": "full paper",
+      "deadline_note": "First-round notification 22 Jan 2027; revised paper 12 Feb 2027; final manuscript 19 Mar 2027.",
+      "status": "closed"
+    },
+    {
       "id": "icra-2027",
       "acronym": "IEEE ICRA 2027",
       "url": "https://2027.ieee-icra.org/",
@@ -2860,6 +2797,69 @@
       "start": "2026-11-27",
       "end": "2026-11-29",
       "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "ingarss-2026",
+      "acronym": "InGARSS 2026",
+      "url": "https://events.vtools.ieee.org/m/537762",
+      "city": "Hyderabad, Telangana",
+      "country": "India",
+      "format": "In person",
+      "sources": [
+        "https://events.vtools.ieee.org/m/537762",
+        "https://www.grss-ieee.org/resources/news/call-for-papers-ingarss-2026/"
+      ],
+      "verified": "2026-10-15",
+      "name": "IEEE India Geoscience and Remote Sensing Symposium",
+      "organizers": "IEEE GRSS",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "deadline": "2026-07-15",
+      "deadline_type": "full paper",
+      "deadline_note": "Originally 30 Jun 2026, extended to 15 Jul 2026.",
+      "status": "past"
+    },
+    {
+      "id": "acmae-2026",
+      "acronym": "ACMAE 2026",
+      "url": "https://acmae.com/",
+      "city": "Phuket",
+      "country": "Thailand",
+      "format": "Not stated",
+      "sources": [
+        "https://ieee-aess.org/ieee-aess-conference-deadlines"
+      ],
+      "verified": "2026-11-21",
+      "name": "17th Asia Conference on Mechanical and Aerospace Engineering",
+      "organizers": "Listed by IEEE AESS",
+      "aess": true,
+      "independent": true,
+      "start": "2026-12-02",
+      "end": "2026-12-04",
+      "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "sti-2026",
+      "acronym": "STI 2026",
+      "url": "https://sti.green.edu.bd/",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "format": "Not stated",
+      "sources": [
+        "https://sti.green.edu.bd/",
+        "https://green.edu.bd/news-details/call-for-papers-sti-2026"
+      ],
+      "verified": "2026-10-15",
+      "name": "IEEE 8th International Conference on Sustainable Technologies for Industry 5.0",
+      "organizers": "Green University of Bangladesh",
+      "venue": "Green University permanent campus, Purbachal",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "deadline": "2026-08-15",
+      "deadline_type": "full paper",
+      "deadline_note": "The university news post and EasyChair list 10–11 Dec 2026 instead.",
       "status": "past"
     }
   ]
