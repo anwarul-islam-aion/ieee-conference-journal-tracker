@@ -1,71 +1,7 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "dyspan-2027",
-      "acronym": "IEEE DySPAN 2027",
-      "url": "https://dyspan2027.ieee-dyspan.org/",
-      "city": "Ottawa",
-      "country": "Canada",
-      "format": "Not stated",
-      "sources": [
-        "https://www.comsoc.org/conferences-events/search",
-        "https://dyspan2027.ieee-dyspan.org/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Symposium on Dynamic Spectrum Access Networks",
-      "organizers": "IEEE ComSoc",
-      "start": "2027-05-17",
-      "end": "2027-05-20",
-      "deadline": "2026-12-07",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
-    {
-      "id": "ias-am-2027",
-      "acronym": "IEEE IAS Annual Meeting 2027",
-      "url": "https://ias-am.ieee.org/2027/",
-      "city": "Rome",
-      "country": "Italy",
-      "format": "Not stated",
-      "sources": [
-        "https://ias-am.ieee.org/2027/call-for-papers/",
-        "https://ias-am.ieee.org/2027/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE Industry Applications Society Annual Meeting",
-      "organizers": "IEEE Industry Applications Society",
-      "start": "2027-06-27",
-      "end": "2027-07-01",
-      "deadline": "2026-12-07",
-      "deadline_type": "digest",
-      "deadline_note": "Notification 15 Feb 2027; final paper with IEEE copyright 15 Apr 2027.",
-      "notes": "Accepted papers must be presented in person.",
-      "status": "open"
-    },
-    {
-      "id": "indiacom-2027",
-      "acronym": "INDIACom-2027",
-      "url": "https://bvicam.ac.in/indiacom/",
-      "city": "New Delhi",
-      "country": "India",
-      "format": "Not stated",
-      "sources": [
-        "https://bvicam.ac.in/indiacom/"
-      ],
-      "verified": "2026-11-21",
-      "name": "International Conference on Computing for Sustainable Global Development",
-      "organizers": "Bharati Vidyapeeth's Institute of Computer Applications and Management (BVICAM)",
-      "venue": "BVICAM, Bharati Vidyapeeth",
-      "start": "2027-04-07",
-      "end": "2027-04-09",
-      "deadline": "2026-12-07",
-      "deadline_type": "full paper",
-      "deadline_note": "Notification 8 Feb 2027; final version and early-bird registration 22 Feb 2027.",
-      "notes": "IEEE Conference ID 74162; papers forwarded to IEEE Xplore subject to IEEE review.",
-      "status": "open"
-    },
     {
       "id": "ims-2027",
       "acronym": "IEEE IMS 2027",
@@ -2324,6 +2260,28 @@
       "status": "closed"
     },
     {
+      "id": "indiacom-2027",
+      "acronym": "INDIACom-2027",
+      "url": "https://bvicam.ac.in/indiacom/",
+      "city": "New Delhi",
+      "country": "India",
+      "format": "Not stated",
+      "sources": [
+        "https://bvicam.ac.in/indiacom/"
+      ],
+      "verified": "2026-11-21",
+      "name": "International Conference on Computing for Sustainable Global Development",
+      "organizers": "Bharati Vidyapeeth's Institute of Computer Applications and Management (BVICAM)",
+      "venue": "BVICAM, Bharati Vidyapeeth",
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "deadline": "2026-12-07",
+      "deadline_type": "full paper",
+      "deadline_note": "Notification 8 Feb 2027; final version and early-bird registration 22 Feb 2027.",
+      "notes": "IEEE Conference ID 74162; papers forwarded to IEEE Xplore subject to IEEE review.",
+      "status": "closed"
+    },
+    {
       "id": "plans-2027",
       "acronym": "PLANS 2027",
       "url": "https://www.ion.org/plans/",
@@ -2475,6 +2433,26 @@
       "status": "closed"
     },
     {
+      "id": "dyspan-2027",
+      "acronym": "IEEE DySPAN 2027",
+      "url": "https://dyspan2027.ieee-dyspan.org/",
+      "city": "Ottawa",
+      "country": "Canada",
+      "format": "Not stated",
+      "sources": [
+        "https://www.comsoc.org/conferences-events/search",
+        "https://dyspan2027.ieee-dyspan.org/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Symposium on Dynamic Spectrum Access Networks",
+      "organizers": "IEEE ComSoc",
+      "start": "2027-05-17",
+      "end": "2027-05-20",
+      "deadline": "2026-12-07",
+      "deadline_type": "full paper",
+      "status": "closed"
+    },
+    {
       "id": "icra-2027",
       "acronym": "IEEE ICRA 2027",
       "url": "https://2027.ieee-icra.org/",
@@ -2615,6 +2593,28 @@
       "deadline": "2026-10-14",
       "deadline_type": "full paper",
       "deadline_note": "Final extension; earlier pages show 30 Sep 2026. Workshop papers due 20 Dec 2026; Recent Results due 1 Feb 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "ias-am-2027",
+      "acronym": "IEEE IAS Annual Meeting 2027",
+      "url": "https://ias-am.ieee.org/2027/",
+      "city": "Rome",
+      "country": "Italy",
+      "format": "Not stated",
+      "sources": [
+        "https://ias-am.ieee.org/2027/call-for-papers/",
+        "https://ias-am.ieee.org/2027/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE Industry Applications Society Annual Meeting",
+      "organizers": "IEEE Industry Applications Society",
+      "start": "2027-06-27",
+      "end": "2027-07-01",
+      "deadline": "2026-12-07",
+      "deadline_type": "digest",
+      "deadline_note": "Notification 15 Feb 2027; final paper with IEEE copyright 15 Apr 2027.",
+      "notes": "Accepted papers must be presented in person.",
       "status": "closed"
     },
     {
