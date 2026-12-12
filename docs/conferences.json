@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
     {
@@ -1540,45 +1540,6 @@
       "status": "tba"
     },
     {
-      "id": "lamc-2026",
-      "acronym": "IEEE LAMC 2026",
-      "url": "http://lamc-ieee.org/",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "format": "Not stated",
-      "sources": [
-        "https://www.mtt.org/mtt-s-sponsored-conferences/",
-        "http://lamc-ieee.org/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE MTT-S Latin America Microwave Conference",
-      "organizers": "IEEE MTT-S",
-      "start": "2026-12-09",
-      "end": "2026-12-11",
-      "deadline_passed": true,
-      "status": "closed"
-    },
-    {
-      "id": "navicon-2026",
-      "acronym": "NAVICON 2026",
-      "url": "https://ieee-nav.org/2026",
-      "city": "Munich",
-      "country": "Germany",
-      "format": "Not stated",
-      "sources": [
-        "https://ieee-aess.org/ieee-aess-conference-deadlines",
-        "https://ieee-aess.org/event/conference/2026-ieee-navigation-conference"
-      ],
-      "verified": "2026-11-21",
-      "name": "2026 IEEE Navigation Conference (first edition)",
-      "organizers": "IEEE AESS",
-      "aess": true,
-      "start": "2026-12-09",
-      "end": "2026-12-11",
-      "deadline_passed": true,
-      "status": "closed"
-    },
-    {
       "id": "icece-2026",
       "acronym": "ICECE 2026",
       "url": "https://icece.org.bd/2026/",
@@ -2860,6 +2821,45 @@
       "deadline": "2026-08-15",
       "deadline_type": "full paper",
       "deadline_note": "The university news post and EasyChair list 10–11 Dec 2026 instead.",
+      "status": "past"
+    },
+    {
+      "id": "lamc-2026",
+      "acronym": "IEEE LAMC 2026",
+      "url": "http://lamc-ieee.org/",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "format": "Not stated",
+      "sources": [
+        "https://www.mtt.org/mtt-s-sponsored-conferences/",
+        "http://lamc-ieee.org/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE MTT-S Latin America Microwave Conference",
+      "organizers": "IEEE MTT-S",
+      "start": "2026-12-09",
+      "end": "2026-12-11",
+      "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "navicon-2026",
+      "acronym": "NAVICON 2026",
+      "url": "https://ieee-nav.org/2026",
+      "city": "Munich",
+      "country": "Germany",
+      "format": "Not stated",
+      "sources": [
+        "https://ieee-aess.org/ieee-aess-conference-deadlines",
+        "https://ieee-aess.org/event/conference/2026-ieee-navigation-conference"
+      ],
+      "verified": "2026-11-21",
+      "name": "2026 IEEE Navigation Conference (first edition)",
+      "organizers": "IEEE AESS",
+      "aess": true,
+      "start": "2026-12-09",
+      "end": "2026-12-11",
+      "deadline_passed": true,
       "status": "past"
     }
   ]
