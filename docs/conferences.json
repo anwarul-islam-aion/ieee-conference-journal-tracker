@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
     {
@@ -1540,27 +1540,6 @@
       "status": "tba"
     },
     {
-      "id": "icece-2026",
-      "acronym": "ICECE 2026",
-      "url": "https://icece.org.bd/2026/",
-      "city": "Dhaka",
-      "country": "Bangladesh",
-      "format": "Not stated",
-      "sources": [
-        "https://icece.org.bd/2026/"
-      ],
-      "verified": "2026-11-21",
-      "name": "14th International Conference on Electrical and Computer Engineering",
-      "organizers": "Dept. of EEE, BUET",
-      "venue": "ECE Building, BUET",
-      "start": "2026-12-10",
-      "end": "2026-12-12",
-      "deadline": "2026-09-15",
-      "deadline_type": "full paper",
-      "deadline_note": "Camera-ready and registration due 22 Nov 2026.",
-      "status": "closed"
-    },
-    {
       "id": "mapcon-2026",
       "acronym": "IEEE MAPCON 2026",
       "url": "https://ieeemapcon.org/",
@@ -2860,6 +2839,27 @@
       "start": "2026-12-09",
       "end": "2026-12-11",
       "deadline_passed": true,
+      "status": "past"
+    },
+    {
+      "id": "icece-2026",
+      "acronym": "ICECE 2026",
+      "url": "https://icece.org.bd/2026/",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "format": "Not stated",
+      "sources": [
+        "https://icece.org.bd/2026/"
+      ],
+      "verified": "2026-11-21",
+      "name": "14th International Conference on Electrical and Computer Engineering",
+      "organizers": "Dept. of EEE, BUET",
+      "venue": "ECE Building, BUET",
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "deadline": "2026-09-15",
+      "deadline_type": "full paper",
+      "deadline_note": "Camera-ready and registration due 22 Nov 2026.",
       "status": "past"
     }
   ]
