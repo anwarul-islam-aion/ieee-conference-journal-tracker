@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "isie-2027",
-      "acronym": "IEEE ISIE 2027",
-      "url": "https://isie2027.ieee-ies.org/",
-      "city": "Paris",
-      "country": "France",
-      "format": "Not stated",
-      "sources": [
-        "https://isie2027.ieee-ies.org/call-for-papers/important-dates/",
-        "https://isie2027.ieee-ies.org/important-dates/"
-      ],
-      "verified": "2026-10-16",
-      "name": "IEEE International Symposium on Industrial Electronics",
-      "organizers": "IEEE Industrial Electronics Society",
-      "dates_text": "June/July 2027",
-      "deadline": "2026-12-15",
-      "deadline_type": "full paper",
-      "notes": "The official site shows two date ranges (15–17 Jun and 30 Jun – 3 Jul 2027).",
-      "status": "open"
-    },
     {
       "id": "icara-2027",
       "acronym": "ICARA 2027",
@@ -2598,6 +2578,26 @@
       "deadline": "2026-11-09",
       "deadline_type": "full paper",
       "deadline_note": "Final deadline (extended from 31 Oct). Notification 5 Mar 2027; final papers 5 Apr 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "isie-2027",
+      "acronym": "IEEE ISIE 2027",
+      "url": "https://isie2027.ieee-ies.org/",
+      "city": "Paris",
+      "country": "France",
+      "format": "Not stated",
+      "sources": [
+        "https://isie2027.ieee-ies.org/call-for-papers/important-dates/",
+        "https://isie2027.ieee-ies.org/important-dates/"
+      ],
+      "verified": "2026-10-16",
+      "name": "IEEE International Symposium on Industrial Electronics",
+      "organizers": "IEEE Industrial Electronics Society",
+      "dates_text": "June/July 2027",
+      "deadline": "2026-12-15",
+      "deadline_type": "full paper",
+      "notes": "The official site shows two date ranges (15–17 Jun and 30 Jun – 3 Jul 2027).",
       "status": "closed"
     },
     {
