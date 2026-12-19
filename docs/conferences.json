@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
     {
@@ -1520,28 +1520,6 @@
       "status": "tba"
     },
     {
-      "id": "mapcon-2026",
-      "acronym": "IEEE MAPCON 2026",
-      "url": "https://ieeemapcon.org/",
-      "city": "Nagpur, Maharashtra",
-      "country": "India",
-      "format": "In person",
-      "sources": [
-        "https://ieeemapcon.org/",
-        "https://enotice.vtools.ieee.org/public/204950"
-      ],
-      "verified": "2026-10-15",
-      "name": "IEEE Microwaves, Antennas and Propagation Conference",
-      "organizers": "IEEE MTT-S · IEEE AP-S · IEEE EMC-S",
-      "venue": "IIM Nagpur",
-      "start": "2026-12-14",
-      "end": "2026-12-18",
-      "deadline": "2026-08-03",
-      "deadline_type": "full paper",
-      "deadline_note": "Sources list 7 Jul, 3 Aug (extended) or 31 Aug 2026. Early-bird registration ends 25 Oct 2026.",
-      "status": "closed"
-    },
-    {
       "id": "ants-2026",
       "acronym": "IEEE ANTS 2026",
       "url": "https://ants2026.ieee-ants.org/",
@@ -2860,6 +2838,28 @@
       "deadline": "2026-09-15",
       "deadline_type": "full paper",
       "deadline_note": "Camera-ready and registration due 22 Nov 2026.",
+      "status": "past"
+    },
+    {
+      "id": "mapcon-2026",
+      "acronym": "IEEE MAPCON 2026",
+      "url": "https://ieeemapcon.org/",
+      "city": "Nagpur, Maharashtra",
+      "country": "India",
+      "format": "In person",
+      "sources": [
+        "https://ieeemapcon.org/",
+        "https://enotice.vtools.ieee.org/public/204950"
+      ],
+      "verified": "2026-10-15",
+      "name": "IEEE Microwaves, Antennas and Propagation Conference",
+      "organizers": "IEEE MTT-S · IEEE AP-S · IEEE EMC-S",
+      "venue": "IIM Nagpur",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "deadline": "2026-08-03",
+      "deadline_type": "full paper",
+      "deadline_note": "Sources list 7 Jul, 3 Aug (extended) or 31 Aug 2026. Early-bird registration ends 25 Oct 2026.",
       "status": "past"
     }
   ]
