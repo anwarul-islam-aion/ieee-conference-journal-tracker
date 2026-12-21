@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "icara-2027",
-      "acronym": "ICARA 2027",
-      "url": "https://icara.us/",
-      "city": "Paris",
-      "country": "France",
-      "format": "Not stated",
-      "sources": [
-        "https://icara.us/",
-        "https://icara.us/registration.html",
-        "https://icara.us/2026.html"
-      ],
-      "verified": "2026-11-21",
-      "name": "13th International Conference on Automation, Robotics and Applications",
-      "organizers": "IEEE · IEEE RAS (co-sponsors)",
-      "independent": true,
-      "start": "2027-02-25",
-      "end": "2027-02-27",
-      "deadline": "2026-12-20",
-      "deadline_type": "full paper",
-      "deadline_note": "Notification 15 Jan 2027; camera-ready and registration 30 Jan 2027. 6 pages in the fee, US$70 per extra page.",
-      "notes": "The 2026 edition (Istanbul) ran online sessions; the 2027 site does not mention online presentation yet.",
-      "status": "open"
-    },
-    {
-      "id": "qpain-2027",
-      "acronym": "QPAIN 2027",
-      "url": "https://qpain.org/",
-      "city": "Chattogram",
-      "country": "Bangladesh",
-      "format": "Hybrid",
-      "sources": [
-        "https://qpain.org/call-for-papers",
-        "https://ieeephotonics.org/conferences/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on Quantum Photonics, Artificial Intelligence & Networking",
-      "organizers": "IEEE Photonics Society Bangladesh Chapter",
-      "start": "2027-04-08",
-      "end": "2027-04-10",
-      "deadline": "2026-12-20",
-      "deadline_type": "full paper",
-      "deadline_note": "Extended from 30 Nov 2026. Notification 5 Feb 2027; camera-ready and registration 20 Feb 2027.",
-      "notes": "The IEEE Photonics Society calendar lists it as hybrid; one other listing says in person.",
-      "status": "open"
-    },
     {
       "id": "iccar-2027",
       "acronym": "ICCAR 2027",
@@ -1520,68 +1474,6 @@
       "status": "tba"
     },
     {
-      "id": "ants-2026",
-      "acronym": "IEEE ANTS 2026",
-      "url": "https://ants2026.ieee-ants.org/",
-      "city": "Roorkee, Uttarakhand",
-      "country": "India",
-      "format": "Not stated",
-      "sources": [
-        "https://www.myhuiban.com/conference/1097"
-      ],
-      "verified": "2026-10-15",
-      "name": "IEEE International Conference on Advanced Networks and Telecommunications Systems",
-      "organizers": "IEEE ComSoc",
-      "venue": "IIT Roorkee",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "deadline": "2026-07-08",
-      "deadline_type": "full paper",
-      "status": "closed"
-    },
-    {
-      "id": "iccit-2026",
-      "acronym": "ICCIT 2026",
-      "url": "https://iccit.org.bd/2026/",
-      "city": "Cox's Bazar",
-      "country": "Bangladesh",
-      "format": "Hybrid",
-      "sources": [
-        "https://iccit.org.bd/2026/"
-      ],
-      "verified": "2026-11-21",
-      "name": "29th International Conference on Computer and Information Technology",
-      "organizers": "IEEE Bangladesh Section",
-      "venue": "Long Beach Hotel",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "deadline": "2026-09-20",
-      "deadline_type": "full paper",
-      "deadline_note": "Notifications sent 18 Nov 2026; camera-ready and registration extended to 25 Nov 2026.",
-      "status": "closed"
-    },
-    {
-      "id": "indicon-2026",
-      "acronym": "INDICON 2026",
-      "url": "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/",
-      "city": "Chennai, Tamil Nadu",
-      "country": "India",
-      "format": "Not stated",
-      "sources": [
-        "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/"
-      ],
-      "verified": "2026-10-15",
-      "name": "23rd IEEE India Council International Conference",
-      "organizers": "IEEE India Council",
-      "venue": "Sri Sai Ram Engineering College",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "deadline": "2026-08-31",
-      "deadline_type": "full paper",
-      "deadline_note": "Acceptance 2 Nov 2026; camera-ready 16 Nov 2026.",
-      "status": "closed"
-    },
-    {
       "id": "comsnets-2027",
       "acronym": "COMSNETS 2027",
       "url": "https://www.comsnets.org/",
@@ -1945,6 +1837,30 @@
       "status": "closed"
     },
     {
+      "id": "icara-2027",
+      "acronym": "ICARA 2027",
+      "url": "https://icara.us/",
+      "city": "Paris",
+      "country": "France",
+      "format": "Not stated",
+      "sources": [
+        "https://icara.us/",
+        "https://icara.us/registration.html",
+        "https://icara.us/2026.html"
+      ],
+      "verified": "2026-11-21",
+      "name": "13th International Conference on Automation, Robotics and Applications",
+      "organizers": "IEEE · IEEE RAS (co-sponsors)",
+      "independent": true,
+      "start": "2027-02-25",
+      "end": "2027-02-27",
+      "deadline": "2026-12-20",
+      "deadline_type": "full paper",
+      "deadline_note": "Notification 15 Jan 2027; camera-ready and registration 30 Jan 2027. 6 pages in the fee, US$70 per extra page.",
+      "notes": "The 2026 edition (Istanbul) ran online sessions; the 2027 site does not mention online presentation yet.",
+      "status": "closed"
+    },
+    {
       "id": "vcc-2027",
       "acronym": "IEEE VCC 2027",
       "url": "https://vcc2027.ieee-vcc.org/",
@@ -2154,6 +2070,28 @@
       "deadline_type": "full paper",
       "deadline_note": "Notification 8 Feb 2027; final version and early-bird registration 22 Feb 2027.",
       "notes": "IEEE Conference ID 74162; papers forwarded to IEEE Xplore subject to IEEE review.",
+      "status": "closed"
+    },
+    {
+      "id": "qpain-2027",
+      "acronym": "QPAIN 2027",
+      "url": "https://qpain.org/",
+      "city": "Chattogram",
+      "country": "Bangladesh",
+      "format": "Hybrid",
+      "sources": [
+        "https://qpain.org/call-for-papers",
+        "https://ieeephotonics.org/conferences/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on Quantum Photonics, Artificial Intelligence & Networking",
+      "organizers": "IEEE Photonics Society Bangladesh Chapter",
+      "start": "2027-04-08",
+      "end": "2027-04-10",
+      "deadline": "2026-12-20",
+      "deadline_type": "full paper",
+      "deadline_note": "Extended from 30 Nov 2026. Notification 5 Feb 2027; camera-ready and registration 20 Feb 2027.",
+      "notes": "The IEEE Photonics Society calendar lists it as hybrid; one other listing says in person.",
       "status": "closed"
     },
     {
@@ -2860,6 +2798,68 @@
       "deadline": "2026-08-03",
       "deadline_type": "full paper",
       "deadline_note": "Sources list 7 Jul, 3 Aug (extended) or 31 Aug 2026. Early-bird registration ends 25 Oct 2026.",
+      "status": "past"
+    },
+    {
+      "id": "ants-2026",
+      "acronym": "IEEE ANTS 2026",
+      "url": "https://ants2026.ieee-ants.org/",
+      "city": "Roorkee, Uttarakhand",
+      "country": "India",
+      "format": "Not stated",
+      "sources": [
+        "https://www.myhuiban.com/conference/1097"
+      ],
+      "verified": "2026-10-15",
+      "name": "IEEE International Conference on Advanced Networks and Telecommunications Systems",
+      "organizers": "IEEE ComSoc",
+      "venue": "IIT Roorkee",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "deadline": "2026-07-08",
+      "deadline_type": "full paper",
+      "status": "past"
+    },
+    {
+      "id": "iccit-2026",
+      "acronym": "ICCIT 2026",
+      "url": "https://iccit.org.bd/2026/",
+      "city": "Cox's Bazar",
+      "country": "Bangladesh",
+      "format": "Hybrid",
+      "sources": [
+        "https://iccit.org.bd/2026/"
+      ],
+      "verified": "2026-11-21",
+      "name": "29th International Conference on Computer and Information Technology",
+      "organizers": "IEEE Bangladesh Section",
+      "venue": "Long Beach Hotel",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "deadline": "2026-09-20",
+      "deadline_type": "full paper",
+      "deadline_note": "Notifications sent 18 Nov 2026; camera-ready and registration extended to 25 Nov 2026.",
+      "status": "past"
+    },
+    {
+      "id": "indicon-2026",
+      "acronym": "INDICON 2026",
+      "url": "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/",
+      "city": "Chennai, Tamil Nadu",
+      "country": "India",
+      "format": "Not stated",
+      "sources": [
+        "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/"
+      ],
+      "verified": "2026-10-15",
+      "name": "23rd IEEE India Council International Conference",
+      "organizers": "IEEE India Council",
+      "venue": "Sri Sai Ram Engineering College",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "deadline": "2026-08-31",
+      "deadline_type": "full paper",
+      "deadline_note": "Acceptance 2 Nov 2026; camera-ready 16 Nov 2026.",
       "status": "past"
     }
   ]
