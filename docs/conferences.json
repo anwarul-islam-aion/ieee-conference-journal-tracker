@@ -1,29 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "iccar-2027",
-      "acronym": "ICCAR 2027",
-      "url": "https://www.iccar.org/",
-      "city": "Nanchang, Jiangxi",
-      "country": "China",
-      "format": "Not stated",
-      "sources": [
-        "https://www.iccar.org/",
-        "https://easychair.org/cfp/ICCAR2027"
-      ],
-      "verified": "2026-11-21",
-      "name": "13th International Conference on Control, Automation and Robotics",
-      "independent": true,
-      "start": "2027-04-23",
-      "end": "2027-04-25",
-      "deadline": "2026-12-25",
-      "deadline_type": "full paper",
-      "deadline_note": "Notification 25 Jan 2027; registration 15 Feb 2027.",
-      "notes": "The 2024–2026 proceedings are in IEEE Xplore (per the conference site).",
-      "status": "open"
-    },
     {
       "id": "icme-2027",
       "acronym": "IEEE ICME 2027",
@@ -2139,6 +2117,28 @@
       "deadline": "2026-10-16",
       "deadline_type": "full paper",
       "deadline_note": "Firm deadline. Notification 15 Dec 2026.",
+      "status": "closed"
+    },
+    {
+      "id": "iccar-2027",
+      "acronym": "ICCAR 2027",
+      "url": "https://www.iccar.org/",
+      "city": "Nanchang, Jiangxi",
+      "country": "China",
+      "format": "Not stated",
+      "sources": [
+        "https://www.iccar.org/",
+        "https://easychair.org/cfp/ICCAR2027"
+      ],
+      "verified": "2026-11-21",
+      "name": "13th International Conference on Control, Automation and Robotics",
+      "independent": true,
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "deadline": "2026-12-25",
+      "deadline_type": "full paper",
+      "deadline_note": "Notification 25 Jan 2027; registration 15 Feb 2027.",
+      "notes": "The 2024–2026 proceedings are in IEEE Xplore (per the conference site).",
       "status": "closed"
     },
     {
