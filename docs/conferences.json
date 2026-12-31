@@ -1,88 +1,7 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "https://github.com/anwarul-islam-aion/ieee-conference-journal-tracker",
   "conferences": [
-    {
-      "id": "icme-2027",
-      "acronym": "IEEE ICME 2027",
-      "url": "https://2027.ieeeicme.org/",
-      "city": "Xiamen",
-      "country": "China",
-      "format": "Not stated",
-      "sources": [
-        "https://signalprocessingsociety.org/events/conference-call-papers"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on Multimedia & Expo",
-      "organizers": "IEEE SPS · IEEE Computer Society · IEEE CASS · IEEE ComSoc",
-      "start": "2027-07-13",
-      "end": "2027-07-17",
-      "deadline": "2026-12-30",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
-    {
-      "id": "icmlcn-2027",
-      "acronym": "IEEE ICMLCN 2027",
-      "url": "https://icmlcn2027.ieee-icmlcn.org/",
-      "city": "Paris",
-      "country": "France",
-      "format": "Not stated",
-      "sources": [
-        "https://www.comsoc.org/conferences-events/search",
-        "https://icmlcn2027.ieee-icmlcn.org/"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE International Conference on Machine Learning for Communication and Networking",
-      "organizers": "IEEE ComSoc",
-      "start": "2027-06-14",
-      "end": "2027-06-16",
-      "deadline": "2026-12-30",
-      "deadline_type": "full paper",
-      "status": "open"
-    },
-    {
-      "id": "southeastcon-2027",
-      "acronym": "IEEE SoutheastCon 2027",
-      "url": "https://ieeesoutheastcon.org/",
-      "city": "Daytona Beach, Florida",
-      "country": "USA",
-      "format": "Not stated",
-      "sources": [
-        "https://ieeesoutheastcon.org/call-for-papers/"
-      ],
-      "verified": "2026-10-16",
-      "name": "IEEE SoutheastCon 2027 — \"Launching A Space Coast Odyssey\"",
-      "organizers": "IEEE Region 3",
-      "venue": "Hilton Daytona Beach Oceanfront Resort",
-      "start": "2027-04-15",
-      "end": "2027-04-18",
-      "deadline": "2026-12-30",
-      "deadline_type": "full paper",
-      "deadline_note": "Rolling review (decisions within ~20 days). Extended abstracts (2 pages) accepted too. Camera-ready 15–25 Feb 2027.",
-      "status": "open"
-    },
-    {
-      "id": "wams-2027",
-      "acronym": "IEEE WAMS 2027",
-      "url": "https://wams27.sasi.ac.in/",
-      "city": "Tadepalligudem, Andhra Pradesh",
-      "country": "India",
-      "format": "Not stated",
-      "sources": [
-        "https://ieeeaps.org/conferences/upcoming-conferences"
-      ],
-      "verified": "2026-11-21",
-      "name": "IEEE Wireless Antenna and Microwave Symposium",
-      "organizers": "IEEE AP-S",
-      "venue": "Sasi Institute of Technology and Engineering",
-      "start": "2027-06-28",
-      "end": "2027-07-01",
-      "deadline": "2026-12-30",
-      "deadline_type": "full paper",
-      "notes": "Deadline from the AP-S listing only; the conference site was not readable.",
-      "status": "open"
-    },
     {
       "id": "idaa-2027",
       "acronym": "IDAA 2027",
@@ -2098,6 +2017,27 @@
       "status": "closed"
     },
     {
+      "id": "southeastcon-2027",
+      "acronym": "IEEE SoutheastCon 2027",
+      "url": "https://ieeesoutheastcon.org/",
+      "city": "Daytona Beach, Florida",
+      "country": "USA",
+      "format": "Not stated",
+      "sources": [
+        "https://ieeesoutheastcon.org/call-for-papers/"
+      ],
+      "verified": "2026-10-16",
+      "name": "IEEE SoutheastCon 2027 — \"Launching A Space Coast Odyssey\"",
+      "organizers": "IEEE Region 3",
+      "venue": "Hilton Daytona Beach Oceanfront Resort",
+      "start": "2027-04-15",
+      "end": "2027-04-18",
+      "deadline": "2026-12-30",
+      "deadline_type": "full paper",
+      "deadline_note": "Rolling review (decisions within ~20 days). Extended abstracts (2 pages) accepted too. Camera-ready 15–25 Feb 2027.",
+      "status": "closed"
+    },
+    {
       "id": "eucap-2027",
       "acronym": "EuCAP 2027",
       "url": "https://www.eucap.org/",
@@ -2372,6 +2312,26 @@
       "status": "closed"
     },
     {
+      "id": "icmlcn-2027",
+      "acronym": "IEEE ICMLCN 2027",
+      "url": "https://icmlcn2027.ieee-icmlcn.org/",
+      "city": "Paris",
+      "country": "France",
+      "format": "Not stated",
+      "sources": [
+        "https://www.comsoc.org/conferences-events/search",
+        "https://icmlcn2027.ieee-icmlcn.org/"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on Machine Learning for Communication and Networking",
+      "organizers": "IEEE ComSoc",
+      "start": "2027-06-14",
+      "end": "2027-06-16",
+      "deadline": "2026-12-30",
+      "deadline_type": "full paper",
+      "status": "closed"
+    },
+    {
       "id": "hpsr-2027",
       "acronym": "IEEE HPSR 2027",
       "url": "https://hpsr2027.ieee-hpsr.org/",
@@ -2454,6 +2414,27 @@
       "status": "closed"
     },
     {
+      "id": "wams-2027",
+      "acronym": "IEEE WAMS 2027",
+      "url": "https://wams27.sasi.ac.in/",
+      "city": "Tadepalligudem, Andhra Pradesh",
+      "country": "India",
+      "format": "Not stated",
+      "sources": [
+        "https://ieeeaps.org/conferences/upcoming-conferences"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE Wireless Antenna and Microwave Symposium",
+      "organizers": "IEEE AP-S",
+      "venue": "Sasi Institute of Technology and Engineering",
+      "start": "2027-06-28",
+      "end": "2027-07-01",
+      "deadline": "2026-12-30",
+      "deadline_type": "full paper",
+      "notes": "Deadline from the AP-S listing only; the conference site was not readable.",
+      "status": "closed"
+    },
+    {
       "id": "acc-2027",
       "acronym": "ACC 2027",
       "url": "https://acc2027.a2c2.org/",
@@ -2494,6 +2475,25 @@
       "deadline": "2026-11-09",
       "deadline_type": "full paper",
       "deadline_note": "Final deadline (extended from 31 Oct). Notification 5 Mar 2027; final papers 5 Apr 2027.",
+      "status": "closed"
+    },
+    {
+      "id": "icme-2027",
+      "acronym": "IEEE ICME 2027",
+      "url": "https://2027.ieeeicme.org/",
+      "city": "Xiamen",
+      "country": "China",
+      "format": "Not stated",
+      "sources": [
+        "https://signalprocessingsociety.org/events/conference-call-papers"
+      ],
+      "verified": "2026-11-21",
+      "name": "IEEE International Conference on Multimedia & Expo",
+      "organizers": "IEEE SPS · IEEE Computer Society · IEEE CASS · IEEE ComSoc",
+      "start": "2027-07-13",
+      "end": "2027-07-17",
+      "deadline": "2026-12-30",
+      "deadline_type": "full paper",
       "status": "closed"
     },
     {
